@@ -869,95 +869,96 @@
     "lidl": "ok",
     "migros": "ok"
    }
+  },
+  {
+   "date": "2026-12-16",
+   "stores": {
+    "aldi": "ok",
+    "aligro": "ok",
+    "coop": "ok",
+    "lidl": "ok",
+    "migros": "ok"
+   }
   }
  ],
  "stores": {
   "aldi": {
    "counts": {
     "basket": 25,
-    "changes": 110,
-    "products": 2277,
+    "changes": 13,
+    "products": 2238,
     "promos": 157
    },
    "error": null,
-   "last_ok": "2026-12-14",
-   "last_run": "2026-12-14T21:38:24+00:00",
-   "prev_ok": "2026-12-13",
-   "requests": 44,
-   "seconds": 50.5,
+   "last_ok": "2026-12-16",
+   "last_run": "2026-12-16T00:45:38+00:00",
+   "prev_ok": "2026-12-14",
+   "requests": 43,
+   "seconds": 45.8,
    "status": "ok",
    "warnings": []
   },
   "aligro": {
    "counts": {
     "basket": 21,
-    "changes": 21,
-    "products": 958,
-    "promos": 958
+    "changes": 4,
+    "products": 957,
+    "promos": 957
    },
    "error": null,
-   "last_ok": "2026-12-14",
-   "last_run": "2026-12-14T21:40:12+00:00",
-   "prev_ok": "2026-12-13",
+   "last_ok": "2026-12-16",
+   "last_run": "2026-12-16T00:48:34+00:00",
+   "prev_ok": "2026-12-14",
    "requests": 14,
-   "seconds": 38.9,
+   "seconds": 42.1,
    "status": "ok",
    "warnings": []
   },
   "coop": {
    "counts": {
     "basket": 32,
-    "changes": 3,
-    "products": 1349,
-    "promos": 844
+    "changes": 108,
+    "products": 1245,
+    "promos": 738
    },
-   "error": "Blocked: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/search/poitrine%20de%20poulet",
-   "last_ok": "2026-12-13",
-   "last_run": "2026-12-14T21:39:21+00:00",
-   "prev_ok": "2026-12-12",
-   "requests": 9,
-   "seconds": 12.6,
-   "status": "error",
-   "warnings": [
-    "akcije Fruits & légumes: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Produits laitiers & œufs: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Viandes & poissons: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Pains & viennoiseries: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Garde-manger: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Friandises & snacks: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Plats cuisinés & surgelés: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
-    "akcije Boissons: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111"
-   ]
+   "error": null,
+   "last_ok": "2026-12-16",
+   "last_run": "2026-12-16T00:47:40+00:00",
+   "prev_ok": "2026-12-13",
+   "requests": 53,
+   "seconds": 76.2,
+   "status": "ok",
+   "warnings": []
   },
   "lidl": {
    "counts": {
     "basket": 8,
-    "changes": 57,
-    "products": 510,
-    "promos": 313
+    "changes": 0,
+    "products": 511,
+    "promos": 314
    },
    "error": null,
-   "last_ok": "2026-12-14",
-   "last_run": "2026-12-14T21:39:33+00:00",
-   "prev_ok": "2026-12-13",
-   "requests": 23,
-   "seconds": 12.4,
+   "last_ok": "2026-12-16",
+   "last_run": "2026-12-16T00:47:52+00:00",
+   "prev_ok": "2026-12-14",
+   "requests": 24,
+   "seconds": 12.1,
    "status": "ok",
    "warnings": []
   },
   "migros": {
    "counts": {
     "basket": 32,
-    "changes": 8,
-    "products": 416,
+    "changes": 6,
+    "products": 415,
     "promos": 69
    },
    "error": null,
-   "last_ok": "2026-12-14",
-   "last_run": "2026-12-14T21:39:08+00:00",
-   "prev_ok": "2026-12-13",
+   "last_ok": "2026-12-16",
+   "last_run": "2026-12-16T00:46:23+00:00",
+   "prev_ok": "2026-12-14",
    "requests": 73,
-   "seconds": 44.1,
+   "seconds": 45.5,
    "status": "ok",
    "warnings": []
   }
