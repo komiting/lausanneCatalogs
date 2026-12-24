@@ -959,86 +959,96 @@
     "lidl": "ok",
     "migros": "ok"
    }
+  },
+  {
+   "date": "2026-12-24",
+   "stores": {
+    "aldi": "ok",
+    "aligro": "ok",
+    "coop": "ok",
+    "lidl": "ok",
+    "migros": "ok"
+   }
   }
  ],
  "stores": {
   "aldi": {
    "counts": {
     "basket": 25,
-    "changes": 126,
-    "products": 2271,
-    "promos": 172
+    "changes": 92,
+    "products": 2273,
+    "promos": 242
    },
    "error": null,
-   "last_ok": "2026-12-23",
-   "last_run": "2026-12-23T11:50:16+00:00",
-   "prev_ok": "2026-12-22",
-   "requests": 43,
-   "seconds": 41.4,
+   "last_ok": "2026-12-24",
+   "last_run": "2026-12-24T11:57:25+00:00",
+   "prev_ok": "2026-12-23",
+   "requests": 44,
+   "seconds": 44.7,
    "status": "ok",
    "warnings": []
   },
   "aligro": {
    "counts": {
     "basket": 18,
-    "changes": 6,
-    "products": 842,
-    "promos": 842
+    "changes": 24,
+    "products": 840,
+    "promos": 840
    },
    "error": null,
-   "last_ok": "2026-12-23",
-   "last_run": "2026-12-23T11:53:10+00:00",
-   "prev_ok": "2026-12-22",
+   "last_ok": "2026-12-24",
+   "last_run": "2026-12-24T12:00:28+00:00",
+   "prev_ok": "2026-12-23",
    "requests": 13,
-   "seconds": 40.7,
+   "seconds": 48.9,
    "status": "ok",
    "warnings": []
   },
   "coop": {
    "counts": {
     "basket": 32,
-    "changes": 48,
-    "products": 1248,
-    "promos": 762
+    "changes": 25,
+    "products": 1250,
+    "promos": 764
    },
    "error": null,
-   "last_ok": "2026-12-23",
-   "last_run": "2026-12-23T11:52:17+00:00",
-   "prev_ok": "2026-12-22",
-   "requests": 54,
-   "seconds": 78.0,
+   "last_ok": "2026-12-24",
+   "last_run": "2026-12-24T11:59:27+00:00",
+   "prev_ok": "2026-12-23",
+   "requests": 53,
+   "seconds": 78.6,
    "status": "ok",
    "warnings": []
   },
   "lidl": {
    "counts": {
     "basket": 5,
-    "changes": 178,
-    "products": 269,
-    "promos": 160
+    "changes": 51,
+    "products": 276,
+    "promos": 167
    },
    "error": null,
-   "last_ok": "2026-12-23",
-   "last_run": "2026-12-23T11:52:30+00:00",
-   "prev_ok": "2026-12-22",
-   "requests": 27,
-   "seconds": 12.9,
+   "last_ok": "2026-12-24",
+   "last_run": "2026-12-24T11:59:39+00:00",
+   "prev_ok": "2026-12-23",
+   "requests": 24,
+   "seconds": 12.5,
    "status": "ok",
    "warnings": []
   },
   "migros": {
    "counts": {
     "basket": 32,
-    "changes": 5,
-    "products": 421,
-    "promos": 78
+    "changes": 11,
+    "products": 422,
+    "promos": 77
    },
    "error": null,
-   "last_ok": "2026-12-23",
-   "last_run": "2026-12-23T11:50:59+00:00",
-   "prev_ok": "2026-12-22",
+   "last_ok": "2026-12-24",
+   "last_run": "2026-12-24T11:58:08+00:00",
+   "prev_ok": "2026-12-23",
    "requests": 72,
-   "seconds": 42.5,
+   "seconds": 43.2,
    "status": "ok",
    "warnings": []
   }
