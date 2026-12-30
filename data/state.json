@@ -1019,38 +1019,48 @@
     "lidl": "ok",
     "migros": "ok"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "stores": {
+    "aldi": "ok",
+    "aligro": "ok",
+    "coop": "error",
+    "lidl": "ok",
+    "migros": "ok"
+   }
   }
  ],
  "stores": {
   "aldi": {
    "counts": {
     "basket": 25,
-    "changes": 14,
-    "products": 2274,
-    "promos": 218
+    "changes": 104,
+    "products": 2239,
+    "promos": 214
    },
    "error": null,
-   "last_ok": "2026-12-29",
-   "last_run": "2026-12-29T13:05:14+00:00",
-   "prev_ok": "2026-12-28",
+   "last_ok": "2026-12-30",
+   "last_run": "2026-12-30T12:17:30+00:00",
+   "prev_ok": "2026-12-29",
    "requests": 43,
-   "seconds": 42.7,
+   "seconds": 42.6,
    "status": "ok",
    "warnings": []
   },
   "aligro": {
    "counts": {
     "basket": 20,
-    "changes": 5,
-    "products": 883,
-    "promos": 883
+    "changes": 1,
+    "products": 882,
+    "promos": 882
    },
    "error": null,
-   "last_ok": "2026-12-29",
-   "last_run": "2026-12-29T13:06:57+00:00",
-   "prev_ok": "2026-12-28",
+   "last_ok": "2026-12-30",
+   "last_run": "2026-12-30T12:19:27+00:00",
+   "prev_ok": "2026-12-29",
    "requests": 15,
-   "seconds": 40.0,
+   "seconds": 48.9,
    "status": "ok",
    "warnings": []
   },
@@ -1063,10 +1073,10 @@
    },
    "error": "Blocked: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/search/poitrine%20de%20poulet",
    "last_ok": "2026-12-28",
-   "last_run": "2026-12-29T13:06:10+00:00",
+   "last_run": "2026-12-30T12:18:27+00:00",
    "prev_ok": "2026-12-27",
    "requests": 9,
-   "seconds": 12.4,
+   "seconds": 12.8,
    "status": "error",
    "warnings": [
     "akcije Fruits & légumes: blocked by bot protection (403) at https://www.coop.ch/rest/v2/coopathome/products/category/m_1111",
@@ -1081,33 +1091,33 @@
   },
   "lidl": {
    "counts": {
-    "basket": 4,
-    "changes": 0,
-    "products": 334,
-    "promos": 235
+    "basket": 7,
+    "changes": 143,
+    "products": 170,
+    "promos": 100
    },
    "error": null,
-   "last_ok": "2026-12-29",
-   "last_run": "2026-12-29T13:06:17+00:00",
-   "prev_ok": "2026-12-28",
-   "requests": 15,
-   "seconds": 7.6,
+   "last_ok": "2026-12-30",
+   "last_run": "2026-12-30T12:18:38+00:00",
+   "prev_ok": "2026-12-29",
+   "requests": 22,
+   "seconds": 10.7,
    "status": "ok",
    "warnings": []
   },
   "migros": {
    "counts": {
     "basket": 32,
-    "changes": 4,
-    "products": 422,
+    "changes": 3,
+    "products": 421,
     "promos": 73
    },
    "error": null,
-   "last_ok": "2026-12-29",
-   "last_run": "2026-12-29T13:05:57+00:00",
-   "prev_ok": "2026-12-28",
+   "last_ok": "2026-12-30",
+   "last_run": "2026-12-30T12:18:15+00:00",
+   "prev_ok": "2026-12-29",
    "requests": 73,
-   "seconds": 43.5,
+   "seconds": 44.9,
    "status": "ok",
    "warnings": []
   }
